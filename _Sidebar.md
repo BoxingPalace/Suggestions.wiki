@@ -9,5 +9,7 @@ Okey
 </details>-->
 
 ## Sidebar of Wiki
+<hr>
+» [Home](https://github.com/BoxingPalace/Suggestions/wiki/)
 » [Discord](https://github.com/BoxingPalace/Suggestions/wiki/discord)<br>
 » [How to Vote](https://github.com/BoxingPalace/Suggestions/wiki/How-to-Vote 'Vote for')
