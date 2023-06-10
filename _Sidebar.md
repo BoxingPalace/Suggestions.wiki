@@ -1,4 +1,4 @@
-<details>
+<!-- <details>
 <summary>Gay</summary>
 
 Okey
@@ -6,7 +6,7 @@ Okey
 ![gay](https://www.hot.at/sub/img/logo.png)
 
 
-</details>
+</details>-->
 
-
-## gay
+## Sidebar of Wiki
+[Discord](https://github.com/BoxingPalace/Suggestions/wiki/discord)
