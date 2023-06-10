@@ -1,1 +1,1 @@
-gay
+&copy; 2023 BoxingPalace.net
